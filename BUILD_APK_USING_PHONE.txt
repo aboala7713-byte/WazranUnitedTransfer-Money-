@@ -1,0 +1,23 @@
+BUILDING THE APK USING ONLY YOUR ANDROID PHONE
+================================================
+
+You can build this project in the cloud from your phone using GitHub Actions. You do not need Android Studio installed on the phone.
+
+1. Sign in or create a GitHub account at https://github.com using Chrome.
+2. Extract WazranUnitedTransfer_Android_Project.zip on your phone.
+3. On GitHub, create a new repository named WazranUnitedTransfer.
+4. Open the repository and choose Add file > Upload files.
+5. Upload the CONTENTS of the extracted project folder (including the hidden .github/workflows/android.yml file). If your file picker hides .github, enable showing hidden files or use GitHub's web upload on desktop mode.
+6. Commit the uploaded files to the main branch.
+7. Open the repository's Actions tab. Select "Build Wazran Android APK" and tap "Run workflow" if it has not started automatically.
+8. Wait for the workflow to finish successfully.
+9. Open the completed workflow run, scroll to Artifacts, and download WazranUnitedTransfer-debug-apk.
+10. Extract the downloaded artifact ZIP. Tap app-debug.apk and allow Android to install apps from that source if Android asks.
+
+If uploading the hidden workflow folder from mobile is difficult, use GitHub's web interface in Chrome with Desktop site enabled.
+
+IMPORTANT:
+- GitHub account and internet access are required for the cloud build.
+- This creates a debug APK for testing, not a signed production release.
+- Keep a separate backup of business records. Reinstalling or clearing app data may remove local records.
+- The app is an offline bookkeeping prototype, not a money-transfer network or bank integration.
